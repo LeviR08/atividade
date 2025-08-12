@@ -1,0 +1,27 @@
+#logo {
+
+    text-align: center;
+}
+#infor {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 25px 30px;
+  border: 3px solid #4a6cf7;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(74, 108, 247, 0.3);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #1a2a4a;
+  font-size: 1.15rem;
+  line-height: 1.6;
+  letter-spacing: 0.02em;
+  user-select: text;
+}
+
+#infor h2 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-weight: 700;
+  font-size: 1.8rem;
+  border-bottom: none; /* sem borda para não criar outra janela */
+  padding-bottom: 0;
+}
